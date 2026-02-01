@@ -1,0 +1,15 @@
+astor==0.8.1
+graphviz==0.20.3
+javalang==0.13.0
+loguru==0.7.2
+matplotlib==3.10.3
+numpy==2.2.5
+openai==1.78.0
+Levenshtein==0.26.1
+scikit_learn==1.6.1
+simplejson==3.20.1
+torch==2.6.0
+transformers==4.50.0
+XlsxWriter==3.2.2
+tiktoken==0.11.0
+colorama==0.4.6
